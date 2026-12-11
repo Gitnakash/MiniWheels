@@ -9,6 +9,8 @@
 const lotesCarrinhos = {
 
   A: [
+    ["Drift-Ender", "DriftEnder.jpg", "super"],
+    ["Buick Regal GNX", "BuickRegalGNX.png", "thunt"],
     ["'69 Dodge Charger Daytona", "69DodgeChargerDaytona.jpg"],
     ["'59 Chevy Impala", "59ChevyImpala.jpg"],
     ["'20 Jeep Gladiator", "20JeepGladiator.jpg"],
@@ -18,7 +20,6 @@ const lotesCarrinhos = {
     ["Deora II", "DeoraII.jpg"],
     ["Carbonator", "Carbonator.jpg"],
     ["Track Ripper", "TrackRipper.jpg"],
-    ["Drift-Ender", "DriftEnder.jpg", "super"],
     ["Porsche 911 Carrera T", "Porsche911CarreraT.jpg"],
     ["Pass 'N Go", "PassNGo.jpg"],
     ["Instant Boost", "InstantBoost.jpg"],
@@ -28,7 +29,6 @@ const lotesCarrinhos = {
     ["2018 Honda Civic Type R", "2018HondaCivicTypeR.jpg"],
     ["'16 Lamborghini Centenario Roadster", "16LamborghiniCentenarioRoadster.jpg"],
     ["2020 Ford Mustang Shelby GT500", "2020FordMustangShelbyGT500.jpg"],
-    ["Buick Regal GNX", "BuickRegalGNX.png", "thunt"],
     ["Ford Mustang Mach-E 1400", "FordMustangMachE1400.jpg"],
     ["Solar Reflex", "SolarReflex.jpg"],
     ["RD-06", "RD06.jpg"],
@@ -36,6 +36,8 @@ const lotesCarrinhos = {
   ],
 
   B: [
+    ["Ford Mustang GTD", "FordMustangGTD.jpg", "super"],
+    ["92 Dodge Viper RT", "92DodgeViperRT.png", "thunt"],
     ["'83 Chevy Silverado", "83ChevySilverado.jpg"],
     ["'70 Dodge Hemi Challenger", "70DodgeHemiChallenger.jpg"],
     ["Purple Passion", "PurplePassion.jpg"],
@@ -57,12 +59,11 @@ const lotesCarrinhos = {
     ["HW K.I.T.T. Concept", "HWKITTConcept.jpg"],
     ["Monster High Ghoul Mobile", "MonsterHighGhoulMobile.jpg"],
     ["Optimus Prime", "OptimusPrime.jpg"],
-    ["Ford Mustang GTD", "FordMustangGTD.jpg", "super"],
     ["Pagani Zonda Cinque", "PaganiZondaCinque.jpg"],
     ["Drift Box", "DriftBox.jpg"],
     ["High-Tail Chaser", "HighTailChaser.jpg"],
     ["Mazda MX-5 Miata", "MazdaMX5Miata.jpg"],
-    ["92 Dodge Viper RT", "92DodgeViperRT.png", "thunt"],
+    
   ],
 
   C: [
