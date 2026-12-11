@@ -1,0 +1,1100 @@
+/* ============================================ GERAL ========================================================= */
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 90px;
+}
+
+body {
+  background-color: rgb(8 8 10);
+  color: rgb(242 242 242);
+  font-family: "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  overflow-x: hidden;
+}
+
+.texto-vermelho {
+  color: rgb(255, 8, 0);
+  -webkit-text-stroke: 1px rgb(255, 255, 255);
+}
+
+/* ---------- acessibilidade ---------- */
+a:focus-visible,
+button:focus-visible {
+  outline: 3px solid rgb(255 255 255);
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {/* retira os movimentos do site para quem ativou reducao de movimento*/
+
+  html {
+    scroll-behavior: auto;
+  }
+
+  * {
+    transition: none !important;
+  }
+}
+
+
+
+
+
+
+/* ================================================ FOTTER =============================================*/
+.rodape {
+  padding: 2.6rem 0 1.4rem;
+  border-top: 2px solid rgb(225 6 0);
+}
+
+.rodapeMenu .nav-link {
+  padding: 0.4rem 1.1rem;
+  color: rgb(242 242 242);
+}
+
+.rodapeMenu .nav-link:hover {
+  color: rgb(225 6 0);
+}
+
+.redes a {
+  font-size: 2rem;
+  line-height: 1;
+  color: rgb(242 242 242);
+  transition: color 0.2s;
+}
+
+.logoRodape {
+  height: 67px;
+}
+
+.redes a:hover {
+  color: rgb(225 6 0);
+}
+
+.creditos {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1.2rem;
+  margin: 2rem 0 0;
+  font-size: 0.8rem;
+  color: rgb(180 180 188);
+}
+
+.creditos::before,
+.creditos::after {
+  content: "";
+  flex: 1;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, rgb(225 6 0));
+}
+
+.creditos::after {
+  transform: scaleX(-1);
+}
+
+
+
+
+
+
+
+
+/* =================================================== HEADER ================================================== */
+
+.topo {
+  background-color: rgb(8 8 10);
+  border-bottom: 3px solid rgb(225 6 0);
+  z-index: 67;
+}
+
+.logo {
+  height: 67px;
+  width: auto;
+  transition: 0.2s;
+}
+
+.logo:hover {
+  animation: chacoalhar 0.4s ease-in-out;
+}
+
+@keyframes chacoalhar {
+  0% {
+    transform: rotate(0deg);
+  }
+
+  25% {
+    transform: rotate(-6deg);
+  }
+
+  50% {
+    transform: rotate(6deg);
+  }
+
+  75% {
+    transform: rotate(-6deg);
+  }
+
+  100% {
+    transform: rotate(0deg);
+  }
+}
+
+
+.topo .navbar-nav {/* espacos no nav entre os botoes de pagina*/
+  gap: 2rem;
+}
+
+.topo .nav-link {/* classe de cada um dos botoes do nav */
+
+  display: flex;
+  flex-direction: column;/* coloca o icone em cima do texto */
+  align-items: center;
+  padding: 0.7rem 2rem;
+  color: rgb(242 242 242);
+  font-weight: 500;
+  font-size: 1rem;
+  border-bottom: 3px solid transparent;
+
+  transition: color 0.2s, border-color 0.2s;
+  border-radius: 15px;
+}
+
+.topo .nav-link i {/* tamanho dos icones */
+  font-size: 1.25rem;
+}
+
+.topo .nav-link:hover,
+.topo .nav-link.active {/* quando passa o mouse em cima ou quando e o ativo */
+
+  color: rgb(225 6 0);
+  border-bottom-color: rgb(225 6 0);
+  background-color: rgb(24, 24, 24);
+
+}
+
+/* ===== HEADER MIDIA QUARY==== */
+
+@media (max-width: 990px) {/* quando o nav e hamburguer */
+  .topo .navbar-nav {
+    gap: 0.2rem;
+  }
+
+  .topo .nav-link {
+    flex-direction: row;
+    gap: 0.8rem;
+    padding: 0.7rem 1rem;
+    border-bottom: 0;
+    /* tira a borda de baixo */
+  }
+}
+
+
+
+
+
+
+
+
+/*===================================== Parte no comeco em destaque com Banner ============================== */
+
+.destaque {
+  position: relative;
+  min-height: 480px;
+  display: flex;
+  align-items: center;
+  border-bottom: 2px solid rgb(255, 8, 0);
+  overflow: hidden;
+
+  background-image: url("../assets/ImagensInicio/fundoDestaque.png");
+  background-size: cover;
+  background-position: right center;
+  background-repeat: no-repeat;
+  transition: all;
+}
+
+.destaqueTitulo {
+  font-family: "Arial Black", "Segoe UI Black", "Trebuchet MS", Arial, sans-serif;
+  font-style: italic;
+  text-transform: uppercase;
+  line-height: 1;
+  font-size: 4rem;
+  text-shadow: 0 4px 18px rgb(0, 0, 0);
+}
+
+.destaqueTitulo .texto-vermelho {
+  display: inline-block;
+  font-size: 4.4rem;
+}
+
+.subDestaque {
+  font-size: 0.65em;
+}
+
+.destaqueTexto {
+  font-size: 1.2rem;
+  line-height: 1.5;
+  max-width: 30rem;
+  margin-bottom: 0.9rem;
+  -webkit-text-stroke: 0.5px rgb(0, 0, 0);
+  text-shadow: 0 2px 4px rgb(0, 0, 0), 0 4px 10px rgb(0, 0, 0), 0 0 20px rgb(0, 0, 0), 0 0 35px rgb(0, 0, 0);
+  font-weight: 750;
+
+}
+
+/* ---- botao do comeco ---- */
+.botaoContorno {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.9rem;
+  padding: 0.85rem 1.7rem;
+  color: rgb(242 242 242);
+  font-weight: 750;
+  background-color: rgb(0, 0, 0);
+  border: 2px solid rgb(225 6 0);
+  border-radius: 100px;
+  transition: 0.2s;
+}
+
+.botaoContorno i {/*i é icone*/
+  color: rgb(225 6 0);
+  transition: color 0.2s;
+}
+
+.botaoContorno:hover {
+  background-color: rgb(225 6 0);
+  color: rgb(255 255 255);
+  transform: scale(1.1);
+}
+
+.botaoContorno:hover i {
+  color: rgb(255 255 255);
+}
+
+
+/* ===== BANNER EM DESTAQUE DO COMECO - MIDIA QUARY ==== */
+
+/* A imagem do fundo vai indo pra esquerda */
+@media (max-width: 1400px) {
+  .destaque {
+    background-position: 80% center;
+  }
+}
+
+@media (max-width: 1300px) {
+  .destaque {
+    background-position: 65% center;
+  }
+}
+
+@media (max-width: 1100px) {
+  .destaque {
+    background-position: 60% center;
+  }
+}
+
+@media (max-width: 991.5px) {/*quando a tela e menor, o fundo escurece e troca a imagem do fundo para uma menor*/
+
+  .destaque {
+    background-image: linear-gradient(rgb(0, 0, 0), transparent), url("../assets/ImagensInicio/fundoDestaqueV2.png");
+    background-position: center;
+  }
+}
+
+/* quando fica em tela menor, o texto diminui junto com a largura da tela, deixando mais responsivo*/
+@media (max-width: 550px) {
+
+  .destaqueTitulo {
+    font-size: 11vw;
+  }
+
+  .destaqueTitulo .texto-vermelho {
+    font-size: 1.07em;
+  }
+
+  .destaqueTexto {
+    max-width: 100%;
+  }
+}
+
+
+
+
+
+
+
+/*=========================================== Carrossel dos Carrinhos mais Populares =======================================*/
+
+.tituloCarrossel {
+  margin-top: 4rem;
+  font-family: "Arial Black", "Segoe UI Black", Arial, sans-serif;
+  font-style: italic;
+  text-transform: uppercase;
+}
+
+.carrossel {
+  width: 100%;
+  overflow: hidden;
+  display: flex;
+  padding: 2rem 0;
+}
+
+.grupo {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+  gap: 30px;
+  padding-right: 30px;
+  animation: rolagem 30s linear infinite;
+  will-change: transform;
+}
+
+.grupo img {
+  width: 100px;
+  height: auto;
+  object-fit: contain;
+  flex-shrink: 0;
+  border-radius: 12px;
+}
+
+.carrossel:hover .grupo {
+  animation-play-state: paused;
+}
+
+@keyframes rolagem {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(-100%);
+  }
+}
+
+
+
+
+
+
+
+
+/* ========================================== Parte sobre o site  ======================================== */
+.sobre {
+  padding: 3.5rem 0 1rem;
+  border-bottom: 1px solid rgb(42 42 49);
+}
+
+.sobreBloco {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 3rem;
+  padding: 2.8rem 3rem;
+  margin-bottom: 2rem;
+  background: radial-gradient(ellipse at 100% 0%, rgba(255, 8, 0, 0.14), transparent 55%), rgb(21 21 26);
+  border: 2px solid rgb(42 42 49);
+  border-left: 8px solid rgb(225 6 0);
+  border-radius: 18px;
+  overflow: hidden;
+}
+
+.sobreIcone {
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 110px;
+  height: 110px;
+  border: 3px solid rgb(225 6 0);
+  border-radius: 50%;
+  background-color: rgb(8 8 10);
+  box-shadow: 0 0 30px rgba(255, 8, 0, 0.637);
+}
+
+.sobreIcone i {
+  font-size: 3.2rem;
+  line-height: 1;
+  color: rgb(225 6 0);
+}
+
+.sobreConteudo {
+  position: relative;
+  z-index: 1;
+  max-width: 60rem;
+}
+
+.sobreConteudo h2 {
+  margin: 0 0 1rem;
+  font-family: "Arial Black", "Segoe UI Black", "Trebuchet MS", Arial, sans-serif;
+  font-style: italic;
+  font-weight: 900;
+  font-size: clamp(1.7rem, 3.4vw, 2.4rem);
+}
+
+.sobreConteudo p {
+  margin: 0;
+  font-size: 1.15rem;
+  line-height: 1.8;
+  color: rgb(180 180 188);
+}
+
+/* ===== SOBRE O SITE - MIDIA QUARY ==== */
+
+@media (max-width: 770px) {
+  .sobreBloco {
+    flex-direction: column;
+    align-items: center;
+    gap: 1.5rem;
+    padding: 2rem 1.5rem;
+  }
+
+  .sobreIcone {
+    width: 84px;
+    height: 84px;
+  }
+
+  .sobreIcone i {
+    font-size: 2.4rem;
+  }
+}
+
+
+
+
+
+
+
+/* ======================================== Partes dos lotes Recentes do Inicio ============================================ */
+.secao {
+  padding: 3.2rem 0;
+}
+
+.tituloSecao {
+  text-transform: uppercase;
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  margin: 0;
+  font-family: "Arial Black", "Segoe UI Black", "Trebuchet MS", Arial, sans-serif;
+  font-style: italic;
+  font-weight: 900;
+  font-size: clamp(1.4rem, 3vw, 2rem);
+}
+
+.cartaoLote {
+  display: block;
+  height: 100%;
+  background-color: rgb(21 21 26);
+  border: 1px solid rgb(42 42 49);
+  border-radius: 14px;
+  overflow: hidden;
+  color: inherit;
+  text-decoration: none;
+  transition: border-color 0.2s, transform 0.2s;
+}
+
+.cartaoLote:hover {
+  border-color: rgb(225 6 0);
+  transform: translateY(-4px);
+  color: inherit;
+}
+
+.cartaoLote-img {
+  aspect-ratio: 16 / 9;
+  background-color: rgb(28 28 34);
+  overflow: hidden;
+}
+
+.cartaoLote-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.cartaoLote-corpo {
+  padding: 0.9rem 1rem 1rem;
+  text-align: center;
+  background-color: rgb(15 15 19);
+}
+
+.cartaoLote-corpo h3 {
+  margin: 0 0 0.2rem;
+  font-size: 1.05rem;
+  font-weight: 700;
+}
+
+.cartaoLote-corpo p {
+  margin: 0;
+  font-size: 0.82rem;
+  color: rgb(180 180 188);
+}
+
+/* ===== PARTE DOS LOTES RECENTES - MIDIA QUARY ==== */
+
+@media (max-width: 368px) {
+  #lotes .row {
+    grid-template-columns: 1fr;
+  }
+
+  #lotes .row>.col {
+    width: 100%;
+  }
+}
+
+
+
+
+
+
+/* ================================================= CONTATO ======================================================= */
+
+.contatoSecao {
+  min-height: 75vh;
+  padding: 5rem 0;
+}
+
+.contatoIntroducao {
+  max-width: 750px;
+  margin: 0 auto 4rem;
+}
+
+.contatoSubtitulo {
+  color: rgb(225 6 0);
+  font-weight: 800;
+  letter-spacing: 4px;
+  font-size: 0.9rem;
+}
+
+.contatoIntroducao h1 {
+  margin: 1rem 0;
+  font-family: "Arial Black", "Segoe UI Black", Arial, sans-serif;
+  font-size: clamp(2.2rem, 5vw, 3.5rem);
+  font-style: italic;
+  text-transform: uppercase;
+}
+
+.contatoIntroducao p {
+  color: rgb(180 180 188);
+  font-size: 1.1rem;
+  line-height: 1.8;
+}
+
+.contatoCartao {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  height: 100%;
+  padding: 2.5rem 1.8rem;
+  text-align: center;
+  text-decoration: none;
+  color: rgb(242 242 242);
+
+  background-color: rgb(21 21 26);
+  border: 2px solid rgb(42 42 49);
+  border-radius: 18px;
+
+  transition: transform 0.25s, border-color 0.25s;
+}
+
+.contatoCartao:hover {
+  transform: translateY(-7px);
+  border-color: rgb(225 6 0);
+  color: rgb(242 242 242);
+}
+
+.contatoIcone {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 85px;
+  height: 85px;
+  margin-bottom: 1.5rem;
+
+  background-color: rgb(8 8 10);
+  border: 2px solid rgb(225 6 0);
+  border-radius: 50%;
+
+  color: rgb(225 6 0);
+  font-size: 2.5rem;
+
+  transition: background-color 0.25s, color 0.25s;
+}
+
+.contatoCartao:hover .contatoIcone {
+  background-color: rgb(225 6 0);
+  color: white;
+}
+
+.contatoCartao h2 {
+  font-size: 1.5rem;
+  font-weight: 800;
+  margin-bottom: 1rem;
+}
+
+.contatoCartao p {
+  color: rgb(180 180 188);
+  line-height: 1.7;
+  margin-bottom: 1.5rem;
+}
+
+.contatoLink {
+  margin-top: auto;
+  color: rgb(225 6 0);
+  font-weight: 700;
+}
+
+/* ===== CONTATOS - MIDIA QUARY ==== */
+
+@media (max-width: 576px) {
+
+  .contatoSecao {
+    padding: 3rem 0;
+  }
+
+  .contatoIntroducao {
+    margin-bottom: 2.5rem;
+  }
+
+  .contatoCartao {
+    padding: 2rem 1.5rem;
+  }
+
+}
+
+
+
+
+
+
+
+/* ================================================ VARIAÇÕES ==================================================== */
+
+.variacoesIntroducao {
+    padding: 5rem 0 4rem;
+    text-align: center;
+}
+
+.variacoesIntroducao span {
+    color: rgb(225 6 0);
+    font-size: 0.85rem;
+    font-weight: 800;
+    letter-spacing: 4px;
+}
+
+.variacoesIntroducao h1 {
+    margin: 1rem 0;
+    font-family: "Arial Black", "Segoe UI Black", Arial, sans-serif;
+    font-size: clamp(2.2rem, 5vw, 3.5rem);
+    font-style: italic;
+    text-transform: uppercase;
+}
+
+.variacoesIntroducao p {
+    max-width: 700px;
+    margin: 0 auto;
+    color: rgb(180 180 188);
+    font-size: 1.1rem;
+    line-height: 1.8;
+}
+
+.variacaoSecao {
+    padding: 4rem 0;
+    border-top: 1px solid rgb(42 42 49);
+}
+
+.variacaoFundo {
+    background-color: rgb(14 14 18);
+}
+
+.variacaoTitulo {
+    display: flex;
+    align-items: center;
+    gap: 1.2rem;
+    margin-bottom: 1.5rem;
+}
+
+.variacaoTitulo > span {
+    color: rgb(225 6 0);
+    font-family: "Arial Black", Arial, sans-serif;
+    font-size: 1.8rem;
+    font-style: italic;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 75px;
+    height: 75px;
+    flex-shrink: 0;
+    border: 3px solid rgb(225 6 0);
+    border-radius: 50%;
+    background-color: rgb(8 8 10);
+    box-shadow: 0 0 20px rgba(255, 8, 0, 0.4);
+    font-weight: 900;
+}
+
+.variacaoTitulo h2 {
+    margin: 0;
+    font-family: "Arial Black", "Segoe UI Black", Arial, sans-serif;
+    font-size: clamp(1.7rem, 4vw, 2.5rem);
+    font-style: italic;
+    text-transform: uppercase;
+}
+
+.variacaoTitulo p {
+    margin: 0.3rem 0 0;
+    color: rgb(180 180 188);
+}
+
+.variacaoDescricao {
+    max-width:1300px;
+    margin-bottom: 2rem;
+    color: rgb(180 180 188);
+    font-size: 1.05rem;
+    line-height: 1.8;
+}
+
+.variacaoCard {
+    height: 100%;
+    overflow: hidden;
+    background-color: rgb(21 21 26);
+    border: 1px solid rgb(48 48 55);
+    border-radius: 15px;
+    transition: transform 0.25s, border-color 0.25s;
+}
+
+.variacaoCard:hover {
+    transform: translateY(-5px);
+    border-color: rgb(225 6 0);
+}
+
+.variacaoImagem {
+    aspect-ratio: 1 / 1;
+    overflow: hidden;
+    background-color: rgb(16 16 20);
+}
+
+.variacaoImagem img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;              
+    object-position: top;          
+    transition: object-position 0.6s ease;
+}
+
+.variacaoImagem:hover img {
+    object-position: bottom;      
+}
+
+.variacaoCardDestaque .variacaoImagem {
+    aspect-ratio: 4 / 3;
+}
+
+
+.variacaoConteudo {
+    padding: 1.5rem;
+}
+
+.variacaoEtiqueta {
+    color: rgb(225 6 0);
+    font-size: 0.75rem;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.variacaoConteudo h3 {
+    margin: 0.5rem 0 0.8rem;
+    font-size: 1.4rem;
+    font-weight: 800;
+}
+
+.variacaoConteudo p {
+    margin: 0;
+    color: rgb(180 180 188);
+    font-size: 0.95rem;
+    line-height: 1.7;
+}
+
+.variacaoCardDestaque {
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+
+/* ===== VARIACOES - MIDIA QUARY ==== */
+
+@media (max-width: 576px) {
+
+    .variacoesIntroducao {
+        padding: 3rem 0;
+    }
+
+    .variacaoSecao {
+        padding: 2.8rem 0;
+    }
+
+    .variacaoTitulo {
+        gap: 0.8rem;
+    }
+
+    .variacaoTitulo > span {
+        font-size: 2.2rem;
+    }
+
+    .variacaoConteudo {
+        padding: 1.2rem;
+    }
+
+}
+
+
+
+
+
+
+
+
+/* ========================================= LOTES ========================================= */
+
+.lotesSecao {
+  min-height: 75vh;
+  padding: 4rem 0;
+}
+
+.lotesIntroducao {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.lotesSubtitulo {
+  color: rgb(225 6 0);
+  font-weight: 800;
+  letter-spacing: 4px;
+  font-size: 0.9rem;
+}
+
+.lotesIntroducao h1 {
+  margin: 0.8rem 0;
+  font-family: "Arial Black", "Segoe UI Black", Arial, sans-serif;
+  font-size: clamp(2.2rem, 5vw, 3.5rem);
+  font-style: italic;
+  text-transform: uppercase;
+}
+
+.lotesIntroducao p {
+  max-width: 650px;
+  color: rgb(180 180 188);
+  font-size: 1.1rem;
+  line-height: 1.8;
+}
+
+.anoBloco {
+  padding: 2rem;
+  background-color: rgb(17 17 21);
+  border: 2px solid rgb(42 42 49);
+  border-top: 5px solid rgb(225 6 0);
+  border-radius: 18px;
+}
+
+.anoCabecalho {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 2rem;
+  padding-bottom: 1.2rem;
+  border-bottom: 1px solid rgb(55 55 62);
+}
+
+.anoCabecalho span {
+  color: rgb(225 6 0);
+  font-size: 0.8rem;
+  font-weight: 800;
+  letter-spacing: 3px;
+}
+
+.anoCabecalho h2 {
+  margin: 0.2rem 0 0;
+  font-family: "Arial Black", Arial, sans-serif;
+  font-size: 3rem;
+  font-style: italic;
+}
+
+.anoCabecalho>i {
+  color: rgb(225 6 0);
+  font-size: 3rem;
+}
+
+.loteCard {
+  display: block;
+  height: 100%;
+  overflow: hidden;
+  color: rgb(242 242 242);
+  text-decoration: none;
+  background-color: rgb(25 25 30);
+  border: 1px solid rgb(48 48 55);
+  border-radius: 13px;
+  transition: transform 0.2s, border-color 0.2s;
+}
+
+.loteCard:hover {
+  color: white;
+  border-color: rgb(225 6 0);
+  transform: translateY(-5px);
+}
+
+.loteImagem {
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  background-color: rgb(30 30 35);
+}
+
+.loteImagem img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s;
+}
+
+.loteCard:hover .loteImagem img {
+  transform: scale(1.06);
+}
+
+.loteInformacao {
+  padding: 1rem;
+}
+
+.loteInformacao>span {
+  color: rgb(225 6 0);
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.loteInformacao h3 {
+  margin: 0.3rem 0;
+  font-size: 1.3rem;
+  font-weight: 800;
+}
+
+.loteInformacao p {
+  margin: 0;
+  color: rgb(180 180 188);
+  font-size: 0.85rem;
+}
+
+.loteAbrir {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 1rem;
+  padding-top: 0.8rem;
+  color: rgb(225 6 0);
+  font-size: 0.9rem;
+  font-weight: 700;
+  border-top: 1px solid rgb(48 48 55);
+}
+
+/* Imagens das capas dos lotes  */
+
+.loteCapa {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.loteCapa img {
+    width: 85%;
+    height: 85%;
+    object-fit: contain;
+}
+
+
+/* ===== LOTES - MIDIA QUARY ==== */
+
+@media (max-width: 576px) {
+  .lotesSecao {
+    padding: 2.5rem 0;
+  }
+
+  .anoBloco {
+    padding: 1rem;
+  }
+
+  .anoCabecalho h2 {
+    font-size: 2.4rem;
+  }
+
+  .anoCabecalho>i {
+    font-size: 2.3rem;
+  }
+
+  .loteInformacao {
+    padding: 0.7rem;
+  }
+
+  .loteInformacao h3 {
+    font-size: 1.05rem;
+  }
+}
+
+
+
+
+
+
+/* ===================== páginas de cada lote (TodosLotes) =================*/
+.superThunt {
+  color: rgb(255 204 0);
+  font-weight: 700;
+}
+ 
+.thunt {
+  color: rgb(170 170 170);
+  font-weight: 700;
+}
+ 
+.linkAqui {
+  color: rgb(225 6 0);
+  font-weight: 700;
+  text-decoration: underline;
+  border: none;
+  outline: none;
+  box-shadow: none;
+}
+ 
+.linkAqui:hover {
+  color: rgb(255 40 30);
+}
+ 
+#listaCarrinhos .loteImagem {
+  aspect-ratio: 1 / 1;
+  overflow: hidden;
+}
+
+#listaCarrinhos .loteImagem img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top;             
+  transition: object-position 0.6s ease;
+}
+
+#listaCarrinhos .loteImagem:hover img {
+  object-position: bottom;          
+}
+
+/* ---------- borda dos mais raro ---------- */
+
+#listaCarrinhos .cardSuperThunt {
+  border: 6px solid rgb(255 204 0);
+  box-shadow: 0 0 14px rgb(255 204 0 / 45%);
+}
+
+#listaCarrinhos .cardThunt {
+  border: 6px solid rgb(255 255 255);
+  box-shadow: 0 0 14px rgb(255 255 255 / 35%);
+}
